@@ -1,0 +1,335 @@
+<!--
+  ============================================================
+  PORTFOLIO — single page site
+  ============================================================
+  Everything you need to personalize is marked with:  EDIT:
+  Search this file for "EDIT:" to find each spot and start at the top.
+  ============================================================
+-->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- EDIT: The text in the browser tab and search results -->
+<title>Your Name — Designer & App Developer</title>
+<meta
+  name="description"
+  content="I design and build fast, beautiful websites and apps for people who care about the details."
+/>
+
+<!-- Social sharing preview (shows up when the link is pasted in messages / socials) -->
+<meta property="og:title" content="Your Name — Designer & App Developer" />
+<meta
+  property="og:description"
+  content="I design and build fast, beautiful websites and apps."
+/>
+<meta property="og:type" content="website" />
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+<!-- Fonts: Fraunces (elegant display) + Inter (clean body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap"
+  rel="stylesheet"
+/>
+
+<link rel="stylesheet" href="css/styles.css" />
+
+<!-- Set the theme before paint to avoid a flash -->
+<script>
+  (function () {
+    var saved = localStorage.getItem("theme");
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var theme = saved || (prefersDark ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <!-- EDIT: YOUR DETAILS — your name / logo mark -->
+    <a class="brand" href="#top" aria-label="Home">
+      <span class="brand-mark">◆</span>
+      <span class="brand-name">Your&nbsp;Name</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button
+        class="theme-toggle"
+        id="theme-toggle"
+        type="button"
+        aria-label="Toggle dark mode"
+      >
+        <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+        <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+      </button>
+      <a class="btn btn--small" href="#contact">Let's talk</a>
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- ============================ HERO ============================ -->
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow reveal">
+        <span class="status-dot" aria-hidden="true"></span>
+        <!-- EDIT: availability line -->
+        Available for new projects
+      </p>
+
+      <!-- EDIT: your headline. Keep it short and confident. -->
+      <h1 class="hero-title reveal">
+        I design &amp; build
+        <em>fast, beautiful</em>
+        websites and apps.
+      </h1>
+
+      <!-- EDIT: one or two sentences about who you help and how -->
+      <p class="hero-sub reveal">
+        I'm a designer and developer who turns ideas into polished,
+        production-ready products — from the first sketch to the live site.
+      </p>
+
+      <div class="hero-actions reveal">
+        <a class="btn btn--primary" href="#work">View my work</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ WORK ============================ -->
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">Selected work</p>
+        <h2 class="section-title">A few things I've built</h2>
+      </div>
+
+      <div class="work-grid">
+        <!--
+          EDIT: PROJECTS
+          Copy one <article> block to add another project.
+          Swap the emoji/gradient thumbnail for a real screenshot:
+          replace the <div class="work-thumb ..."> with
+          <img class="work-thumb" src="assets/project-name.jpg" alt="..." />
+        -->
+
+        <!-- Project 1 -->
+        <article class="work-card reveal">
+          <div class="work-thumb work-thumb--a" aria-hidden="true">
+            <span>◈</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta">
+              <span class="tag">Web App</span>
+              <span class="tag">2025</span>
+            </div>
+            <h3 class="work-title">Project One</h3>
+            <p class="work-desc">
+              A short, plain-English description of what you built, who it was
+              for, and the result. One or two sentences is plenty.
+            </p>
+            <ul class="work-tech">
+              <li>React</li>
+              <li>Node</li>
+              <li>Tailwind</li>
+            </ul>
+            <div class="work-links">
+              <a href="#" target="_blank" rel="noopener">Live demo →</a>
+              <a href="#" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="work-card reveal">
+          <div class="work-thumb work-thumb--b" aria-hidden="true">
+            <span>❖</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta">
+              <span class="tag">Mobile App</span>
+              <span class="tag">2025</span>
+            </div>
+            <h3 class="work-title">Project Two</h3>
+            <p class="work-desc">
+              Describe the problem you solved and the impact. Numbers help —
+              "cut load time in half", "3k users in month one", etc.
+            </p>
+            <ul class="work-tech">
+              <li>React Native</li>
+              <li>Firebase</li>
+            </ul>
+            <div class="work-links">
+              <a href="#" target="_blank" rel="noopener">Live demo →</a>
+              <a href="#" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="work-card reveal">
+          <div class="work-thumb work-thumb--c" aria-hidden="true">
+            <span>✦</span>
+          </div>
+          <div class="work-body">
+            <div class="work-meta">
+              <span class="tag">Website</span>
+              <span class="tag">2024</span>
+            </div>
+            <h3 class="work-title">Project Three</h3>
+            <p class="work-desc">
+              Keep the tone confident and specific. Focus on the outcome for
+              the client, not just the tech you used.
+            </p>
+            <ul class="work-tech">
+              <li>Next.js</li>
+              <li>Sanity CMS</li>
+            </ul>
+            <div class="work-links">
+              <a href="#" target="_blank" rel="noopener">Live demo →</a>
+              <a href="#" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ ABOUT ============================ -->
+  <section class="section section--about" id="about">
+    <div class="container about-grid">
+      <div class="about-portrait reveal" aria-hidden="true">
+        <!-- EDIT: replace with a real photo:
+             <img src="assets/portrait.jpg" alt="Your Name" /> -->
+        <div class="portrait-placeholder"><span>YN</span></div>
+      </div>
+
+      <div class="about-text reveal">
+        <p class="section-label">About</p>
+        <!-- EDIT: your story, in your own voice -->
+        <h2 class="section-title">
+          Hi, I'm <span class="accent-text">Your Name</span> — a designer and
+          developer.
+        </h2>
+        <p>
+          I help startups and small businesses ship products that look great
+          and actually work. I care about the small details: fast load times,
+          clean typography, and interfaces that feel effortless to use.
+        </p>
+        <p>
+          When I'm not building, you'll find me [EDIT: a hobby or two — this
+          makes you memorable and human].
+        </p>
+
+        <ul class="skills">
+          <li>UI / UX Design</li>
+          <li>Front-End Development</li>
+          <li>Responsive Web</li>
+          <li>Mobile Apps</li>
+          <li>Performance</li>
+          <li>Accessibility</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ SERVICES ============================ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">Services</p>
+        <h2 class="section-title">How I can help</h2>
+      </div>
+
+      <div class="services-grid">
+        <!-- EDIT: your services -->
+        <div class="service-card reveal">
+          <div class="service-num">01</div>
+          <h3>App Development</h3>
+          <p>
+            Web and mobile apps built to be fast, reliable, and easy to grow —
+            from MVP to launch and beyond.
+          </p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-num">02</div>
+          <h3>Web Design &amp; Build</h3>
+          <p>
+            Marketing sites and landing pages that convert — designed and coded
+            end to end, ready for your domain.
+          </p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-num">03</div>
+          <h3>Product &amp; UX</h3>
+          <p>
+            Turning rough ideas into clear, usable interfaces with wireframes,
+            prototypes, and a design system you can reuse.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CONTACT ============================ -->
+  <section class="section section--contact" id="contact">
+    <div class="container contact-inner reveal">
+      <p class="section-label">Contact</p>
+      <h2 class="contact-title">
+        Have a project in mind?<br />Let's make something great.
+      </h2>
+      <!-- EDIT: your email address (also update the mailto link) -->
+      <a class="btn btn--primary btn--large" href="mailto:jjcalh@gmail.com">
+        jjcalh@gmail.com
+      </a>
+
+      <ul class="socials">
+        <!-- EDIT: your links -->
+        <li><a href="#" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Twitter / X</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Dribbble</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>&copy; <span id="year"></span> Your Name</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
