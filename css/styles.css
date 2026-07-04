@@ -481,6 +481,9 @@ h3 {
 .work-thumb--c {
   background: linear-gradient(135deg, #4a6b52, #86ab7f);
 }
+.work-thumb--d {
+  background: linear-gradient(135deg, #6a4a72, #a07fb0);
+}
 
 .work-body {
   padding: 1.5rem;
